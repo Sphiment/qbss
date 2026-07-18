@@ -5,7 +5,7 @@ A dependency-free static site for individual student idea canvases. It deploys d
 ## Structure
 
 - `index.html` — public class landing page
-- `student1.html` — Student One's single page, available at `/student1`
+- `student1.html`, `student2.html`, and `student3.html` — the three individual student pages
 - `styles.css` and `app.js` — shared presentation and local-only editing
 - `vercel.json` — enables extension-free URLs
 
