@@ -1,21 +1,13 @@
-# QBS Labs Student Studio
+# QBS Labs Student Projects
 
-A dependency-free static site for individual student idea canvases. It deploys directly to Vercel with no build command or backend.
+A dependency-free gallery of seven distinct student websites. It deploys directly to Vercel with no build command or backend.
 
 ## Structure
 
-- `index.html` — public class landing page
-- `student1.html`, `student2.html`, and `student3.html` — the three individual student pages
-- `styles.css` and `app.js` — shared presentation and local-only editing
+- `index.html` — public project directory
+- `dawaei.html`, `nat.html`, `mahertravel.html`, `aya.html`, `mhd.html`, `archtis.html`, and `layan-halis.html` — individual project sites
+- `styles.css` — seven distinct responsive visual systems
 - `vercel.json` — enables extension-free URLs
-
-## Add a student
-
-1. Copy `student1.html` to a URL-safe filename, such as `maya-chen.html`.
-2. Replace `student1`, `Student One`, and `Workspace 01` in that file.
-3. Add the student to the list in `index.html` with `href="/maya-chen"`.
-
-Each student's edits are saved in their own browser using `localStorage`. Nothing is uploaded, so students should use **Export notes** to keep a portable backup.
 
 ## Run locally
 
