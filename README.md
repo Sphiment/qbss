@@ -1,12 +1,12 @@
 # QBS Labs Student Projects
 
-A dependency-free gallery of seven distinct student websites. It deploys directly to Vercel with no build command or backend.
+A dependency-free gallery of eight distinct student websites. It deploys directly to Vercel with no build command or backend.
 
 ## Structure
 
 - `index.html` — public project directory
-- `dawaei.html`, `nat.html`, `mahertravel.html`, `aya.html`, `mhd.html`, `archtis.html`, and `layan-halis.html` — individual project sites
-- `styles.css` — seven distinct responsive visual systems
+- `dawaei.html`, `nat.html`, `mahertravel.html`, `aya.html`, `mhd.html`, `archtis.html`, `layan-halis.html`, and `fitplug.html` — individual project sites
+- `styles.css` — eight distinct responsive visual systems
 - `vercel.json` — enables extension-free URLs
 
 ## Run locally
